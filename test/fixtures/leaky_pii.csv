@@ -1,0 +1,4 @@
+# Dummy PII test dataset — ALL VALUES ARE FAKE
+name,email,phone,ssn,aadhaar
+Test User,alice.developer@company.io,+1-415-555-0199,123-45-6789,2345 6789 0123
+Safe Example,placeholder@example.com,not-a-phone,000-00-0000,0000 0000 0000

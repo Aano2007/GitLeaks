@@ -1,0 +1,6 @@
+# Example .guardianignore file
+# Add file paths or glob patterns (one per line) to skip during scans.
+
+test/fixtures/
+docs/examples/*.md
+*.snap

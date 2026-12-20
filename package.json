@@ -1,0 +1,37 @@
+{
+  "name": "@aano1825/secret-guardian",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency Git pre-commit secret & PII scanner using regex patterns and Shannon entropy analysis.",
+  "type": "module",
+  "bin": {
+    "secret-guardian": "bin/secret-guardian.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    ".guardianignore.example",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "aano1825",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "scan": "node ./bin/secret-guardian.js scan",
+    "scan:fixtures": "node ./bin/secret-guardian.js scan --path test/fixtures"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "git",
+    "pre-commit",
+    "secret-scanning",
+    "pii",
+    "security",
+    "devsecops",
+    "entropy"
+  ],
+  "license": "MIT"
+}
